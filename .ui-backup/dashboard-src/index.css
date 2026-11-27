@@ -1,0 +1,48 @@
+@import "tailwindcss";
+@import "leaflet/dist/leaflet.css";
+@import "@fontsource/ibm-plex-sans-arabic/400.css";
+@import "@fontsource/ibm-plex-sans-arabic/500.css";
+@import "@fontsource/ibm-plex-sans-arabic/600.css";
+@import "@fontsource/ibm-plex-sans-arabic/700.css";
+
+/* Design system: "Accessible & Ethical" (ui-ux-pro-max) — navy foreground, one
+   blue primary, neutral surfaces, visible focus rings. Same tokens as the app. */
+@theme {
+  --font-sans: "IBM Plex Sans Arabic", ui-sans-serif, system-ui, sans-serif;
+
+  --color-brand-50: #f0f9ff;
+  --color-brand-100: #e0f2fe;
+  --color-brand-500: #0369a1;
+  --color-brand-600: #075985;
+  --color-brand-700: #0c4a6e;
+  --color-ink: #0f172a;
+  --color-lost: #c2410c;
+  --color-found: #0f766e;
+}
+
+html {
+  color: var(--color-ink);
+  background: #f8fafc;
+  -webkit-font-smoothing: antialiased;
+}
+body { line-height: 1.55; }
+
+:focus-visible { outline: 2px solid var(--color-brand-500); outline-offset: 2px; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { transition-duration: 0.01ms !important; animation-duration: 0.01ms !important; }
+}
+
+@utility btn { @apply inline-flex min-h-9 cursor-pointer items-center justify-center gap-1.5 rounded-lg px-3.5 py-1.5 text-sm font-medium transition-colors duration-150 disabled:cursor-not-allowed disabled:opacity-50; }
+.btn-primary { @apply btn bg-brand-500 text-white shadow-sm hover:bg-brand-600; }
+.btn-ghost { @apply btn border border-slate-300 bg-white text-slate-700 hover:border-slate-400 hover:bg-slate-50; }
+.btn-danger { @apply btn bg-red-700 text-white shadow-sm hover:bg-red-800; }
+.btn-success { @apply btn bg-emerald-700 text-white shadow-sm hover:bg-emerald-800; }
+
+.input { @apply min-h-9 w-full rounded-lg border border-slate-300 bg-white px-3 py-1.5 text-sm text-ink outline-none transition-colors placeholder:text-slate-400 focus:border-brand-500 focus:ring-2 focus:ring-brand-500/20; }
+.card { @apply rounded-2xl border border-slate-200 bg-white shadow-[0_1px_2px_rgba(15,23,42,0.04)]; }
+.th { @apply px-4 py-2.5 text-start text-xs font-semibold text-slate-500; }
+.td { @apply px-4 py-3 align-top text-sm; }
+
+/* Leaflet popups inherit the app font. */
+.leaflet-container { font-family: var(--font-sans); }

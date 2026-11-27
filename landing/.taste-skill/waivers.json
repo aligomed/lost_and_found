@@ -1,0 +1,7 @@
+[
+  { "check": "copy-headline", "target": "h1#hero-h", "reason": "The h1 is Arabic: it reads 'lost and found app in Libya', the category and the place; the check matches only the English flag words lost, found and app." },
+  { "check": "stagger", "target": "div.faq.span-6", "reason": "The page is right to left: every question and answer starts on the same right edge; the left ends are the ragged line ends of Arabic text." },
+  { "check": "off-grid", "target": "p.t-lead.muted", "reason": "Right-to-left paragraph: it starts on the split line at the right; x 86 is where its last line ends, not where it starts." },
+  { "check": "container-edges", "target": "p.hero__kicker", "reason": "Right-to-left page: the notice line starts on the container's right line at x 1360, the mirror of the left line the check expects." },
+  { "check": "container-edges", "target": "div.footer__legal > span", "reason": "Right-to-left page: the legal line starts on the container's right line, the mirror of the left line the check expects." }
+]

@@ -1,0 +1,1093 @@
+{
+ "start": "2026-11-26T19:17:15.770Z",
+ "round": 3,
+ "idle": 0,
+ "errors": 0,
+ "status": "open",
+ "history": [
+  {
+   "at": "2026-11-26T19:44:44.815Z",
+   "mode": "manual",
+   "status": "fail",
+   "fails": 14,
+   "round": 1,
+   "reused": false,
+   "stopHookActive": false
+  },
+  {
+   "at": "2026-11-26T19:48:14.702Z",
+   "mode": "manual",
+   "status": "fail",
+   "fails": 14,
+   "round": 2,
+   "reused": false,
+   "stopHookActive": false
+  },
+  {
+   "at": "2026-11-26T19:50:42.763Z",
+   "mode": "hook",
+   "host": "claude",
+   "status": "open",
+   "fails": 14,
+   "round": 3,
+   "reused": false,
+   "stopHookActive": false,
+   "decision": "block",
+   "reason": "rounds used up (3 of 3), 14 FAILs open:"
+  },
+  {
+   "at": "2026-11-26T19:50:51.261Z",
+   "mode": "hook",
+   "host": "claude",
+   "decision": "allow",
+   "reason": "no build is active here",
+   "stopHookActive": true
+  }
+ ],
+ "max": 3,
+ "marker": {
+  "page": "index.html",
+  "url": null,
+  "root": null,
+  "kind": "software",
+  "category": "lost and found app for Libya",
+  "primary": "Download the Android app",
+  "rounds": 3,
+  "start": "2026-11-26T19:17:15.770Z",
+  "by": "gate.mjs --start"
+ },
+ "manual": true,
+ "roundKey": "e47e6516f029a084:9bff7374",
+ "roundFree": false,
+ "idleFree": false,
+ "blockKey": null,
+ "fp": "e47e6516f029a084",
+ "page": "index.html",
+ "found": {
+  "fails": [
+   {
+    "check": "copy-headline",
+    "where": "h1#hero-h \"تطبيق المفقودات والموجودات في ليبيا\"",
+    "msg": "\"تطبيق المفقودات والموجودات في ليبيا\" does not name what is sold (lost and found app for libya, lost, found, app, from flags)",
+    "fix": "put the category noun in the h1 (and who it is for, or where), in 2 to 8 words",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "copy-headline"
+    ],
+    "wheres": [
+     "h1#hero-h \"تطبيق المفقودات والموجودات في ليبيا\""
+    ]
+   },
+   {
+    "check": "stagger",
+    "where": "section#faq > div.wrap.grid > div.faq.span-6 \"هل يرى الآخرون رقم هاتفي؟ لا. يُستخدم ال\"",
+    "msg": "5 rows start at 4 different left offsets (+5, +261, +160, +5, +0px)",
+    "fix": "start every row of the list on one left edge",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "stagger"
+    ],
+    "wheres": [
+     "section#faq > div.wrap.grid > div.faq.span-6 \"هل يرى الآخرون رقم هاتفي؟ لا. يُستخدم ال\""
+    ]
+   },
+   {
+    "check": "off-grid",
+    "where": "div.wrap.fill-host > div.grid.grid--top > div.span-6.start-7 > p.t-lead.muted \"يرى فريق المراجعة كل بلاغ جديد مع قراءة \"",
+    "msg": "left edge at 86px, 6px off the page margin at 80px (5 elements, like div.ui.app)",
+    "fix": "move it onto the page margin, or the column edge its section uses",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "off-grid"
+    ],
+    "wheres": [
+     "div.wrap.fill-host > div.grid.grid--top > div.span-6.start-7 > p.t-lead.muted \"يرى فريق المراجعة كل بلاغ جديد مع قراءة \""
+    ]
+   },
+   {
+    "check": "container-edges",
+    "where": "div.wrap > div.hero-text.grid > div.hero__text.span-5 > p.hero__kicker \"يعمل في 20 مدينة ليبية\"",
+    "msg": "1 text block starts on a left line at x 1352, 1272px from the container's left: text starts on the container's left, or on one split line (x 623, 732, 841) (SR-6)",
+    "fix": "start the text on the container's left, or on the one split line every split shares",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "container-edges"
+    ],
+    "wheres": [
+     "div.wrap > div.hero-text.grid > div.hero__text.span-5 > p.hero__kicker \"يعمل في 20 مدينة ليبية\""
+    ]
+   },
+   {
+    "check": "container-edges",
+    "where": "div.wrap > div.closing__links > div.footer__legal > span \"© 2026 المفقودات ليبيا\"",
+    "msg": "1 text block starts on a left line at x 1313, 1233px from the container's left: text starts on the container's left, or on one split line (x 623, 732, 841) (SR-6)",
+    "fix": "start the text on the container's left, or on the one split line every split shares",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "container-edges"
+    ],
+    "wheres": [
+     "div.wrap > div.closing__links > div.footer__legal > span \"© 2026 المفقودات ليبيا\""
+    ]
+   },
+   {
+    "check": "container-edges",
+    "where": "h2#faq-h \"أسئلة\"",
+    "msg": "1 text block starts on a left line at x 1258, 1178px from the container's left: text starts on the container's left, or on one split line (x 623, 732, 841) (and 19 more like it: \"أسئلة\", x 1224, x 1102) (SR-6)",
+    "fix": "start the text on the container's left, or on the one split line every split shares",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "container-edges"
+    ],
+    "wheres": [
+     "h2#faq-h \"أسئلة\""
+    ]
+   },
+   {
+    "check": "off-grid",
+    "where": "div.wrap > div.hero-text.grid > div.hero__text.span-5 > p.hero__lead \"انشر صورة وبضع كلمات عمّا فقدته أو وجدته\"",
+    "msg": "left edge at 44.5px, 20.5px off the page margin at 24px (10 elements, like a.btn.btn--primary)",
+    "fix": "move it onto the page margin, or the column edge its section uses",
+    "widths": [
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "off-grid"
+    ],
+    "wheres": [
+     "div.wrap > div.hero-text.grid > div.hero__text.span-5 > p.hero__lead \"انشر صورة وبضع كلمات عمّا فقدته أو وجدته\""
+    ]
+   },
+   {
+    "check": "off-grid",
+    "where": "div.group > div.grid > article.card.card--row:nth-of-type(1) > p \"تدخل برمز يصلك في رسالة نصية. يتحدث من و\"",
+    "msg": "left edge at 32.5px, 8.5px off the page margin at 24px (10 elements, like div.panel); 1 more in this section off the grid too (p at 38.5px)",
+    "fix": "move it onto the page margin, or the column edge its section uses",
+    "widths": [
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "off-grid"
+    ],
+    "wheres": [
+     "div.group > div.grid > article.card.card--row:nth-of-type(1) > p \"تدخل برمز يصلك في رسالة نصية. يتحدث من و\""
+    ]
+   },
+   {
+    "check": "off-grid",
+    "where": "div.wrap.grid > div.faq.span-6 > div.faq__item:nth-of-type(1) > p \"لا. يُستخدم الرقم مرة واحدة لإرسال رمز ا\"",
+    "msg": "left edge at 40.5px, 16.5px off the page margin at 24px (10 elements, like div.faq-scr); 2 more in this section off the grid too (p at 42.5px, p at 39px)",
+    "fix": "move it onto the page margin, or the column edge its section uses",
+    "widths": [
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "off-grid"
+    ],
+    "wheres": [
+     "div.wrap.grid > div.faq.span-6 > div.faq__item:nth-of-type(1) > p \"لا. يُستخدم الرقم مرة واحدة لإرسال رمز ا\""
+    ]
+   },
+   {
+    "check": "edge-left",
+    "where": "section.hero.hero--split p.hero__lead \"انشر صورة وبضع كلمات عمّا فقدته \"",
+    "msg": "starts at x 856; the lines are 80 and the column starts",
+    "fix": "start it on the .wrap left line",
+    "widths": [
+     1440
+    ],
+    "from": "layout",
+    "ids": [
+     "edge-left"
+    ],
+    "wheres": [
+     "section.hero.hero--split p.hero__lead \"انشر صورة وبضع كلمات عمّا فقدته \""
+    ]
+   },
+   {
+    "check": "edge-left",
+    "where": "#trust h2 \"ما يفعله التطبيق لأجلك. ورقمك يب\"",
+    "msg": "starts at x 600; the lines are 80 and the column starts",
+    "fix": "start it on the .wrap left line",
+    "widths": [
+     1440
+    ],
+    "from": "layout",
+    "ids": [
+     "edge-left"
+    ],
+    "wheres": [
+     "#trust h2 \"ما يفعله التطبيق لأجلك. ورقمك يب\""
+    ]
+   },
+   {
+    "check": "edge-left",
+    "where": "#faq p \"لا. يُستخدم الرقم مرة واحدة لإرس\"",
+    "msg": "starts at x 93.6; the lines are 80 and the column starts",
+    "fix": "start it on the .wrap left line",
+    "widths": [
+     1440
+    ],
+    "from": "layout",
+    "ids": [
+     "edge-left"
+    ],
+    "wheres": [
+     "#faq p \"لا. يُستخدم الرقم مرة واحدة لإرس\""
+    ]
+   },
+   {
+    "check": "edge-left",
+    "where": "#faq p \"ليس بعد. التطبيق يعمل على هواتف \"",
+    "msg": "starts at x 93.6; the lines are 80 and the column starts",
+    "fix": "start it on the .wrap left line",
+    "widths": [
+     1440
+    ],
+    "from": "layout",
+    "ids": [
+     "edge-left"
+    ],
+    "wheres": [
+     "#faq p \"ليس بعد. التطبيق يعمل على هواتف \""
+    ]
+   },
+   {
+    "check": "edge-left",
+    "where": "#faq p \"يراجع مشرف كل بلاغ أولًا. تبدأ ا\"",
+    "msg": "starts at x 93.6; the lines are 80 and the column starts",
+    "fix": "start it on the .wrap left line",
+    "widths": [
+     1440
+    ],
+    "from": "layout",
+    "ids": [
+     "edge-left"
+    ],
+    "wheres": [
+     "#faq p \"يراجع مشرف كل بلاغ أولًا. تبدأ ا\""
+    ]
+   },
+   {
+    "check": "edge-left",
+    "where": "#faq p \"لا. يطلب منك التطبيق وصف الوثيقة\"",
+    "msg": "starts at x 93.6; the lines are 80 and the column starts",
+    "fix": "start it on the .wrap left line",
+    "widths": [
+     1440
+    ],
+    "from": "layout",
+    "ids": [
+     "edge-left"
+    ],
+    "wheres": [
+     "#faq p \"لا. يطلب منك التطبيق وصف الوثيقة\""
+    ]
+   },
+   {
+    "check": "edge-left",
+    "where": "#faq p \"أنت ومن وجده. الذكاء الاصطناعي ي\"",
+    "msg": "starts at x 93.6; the lines are 80 and the column starts",
+    "fix": "start it on the .wrap left line",
+    "widths": [
+     1440
+    ],
+    "from": "layout",
+    "ids": [
+     "edge-left"
+    ],
+    "wheres": [
+     "#faq p \"أنت ومن وجده. الذكاء الاصطناعي ي\""
+    ]
+   },
+   {
+    "check": "lines",
+    "where": "page",
+    "msg": "headings and leads start on 3 lines (x 840.7, 856, 600); the page has 80 and one split line",
+    "fix": "put the block on the .wrap lines or the grid columns",
+    "widths": [
+     1440
+    ],
+    "from": "layout",
+    "ids": [
+     "lines"
+    ],
+    "wheres": [
+     "page"
+    ]
+   },
+   {
+    "check": "edge-left",
+    "where": "nav logo",
+    "msg": "at x 1203.3, the page's left line is 80",
+    "fix": "start it on the .wrap left line",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "layout",
+    "ids": [
+     "edge-left"
+    ],
+    "wheres": [
+     "nav logo"
+    ]
+   },
+   {
+    "check": "edge-right",
+    "where": "nav actions",
+    "msg": "end at x 325.5, the page's right line is 1360",
+    "fix": "end it on the .wrap right line",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "layout",
+    "ids": [
+     "edge-right"
+    ],
+    "wheres": [
+     "nav actions"
+    ]
+   }
+  ],
+  "warns": [
+   {
+    "check": "cut-text",
+    "where": "div.ui.ui-notify > ul.ui-notify__list > li.ui-note:nth-of-type(3) > span.ui-avatar.ui-note__av \"س\"",
+    "msg": "cut 6px at the bottom by the overflow of div.group > div.grid > article.card.card--row:nth-of-type(2) > div.panel: a fragment run out through its panel's edge (and 1 more like it: \"وجدت محفظتك قرب الجامعة\")",
+    "fix": "give the text room: no overflow clipping a line, no line past its box",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "scroll-reveal",
+    "where": "section#how \"من البلاغ إلى الاستلام في 3 خطوات انشر ب\"",
+    "msg": "starts \"border-left-color\" (0.3 s) the moment it is scrolled into view (an IntersectionObserver) on li.mo-pc__step:nth-of-type(1) (inside a dealt moment's section, [data-moment]: an enter moment is expected on every kind; its still is judged under reduced motion)",
+    "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "pinned",
+    "where": "section#how > div.wrap.mo-pc__grid \"من البلاغ إلى الاستلام في 3 خطوات انشر ب\"",
+    "msg": "held on screen for 1 screen of scroll (position: sticky) while the page moves on (inside a dealt moment's section, [data-moment]: expected on every kind, two moments at most, house rule; its still is judged under reduced motion)",
+    "fix": "let the section scroll with the page",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "cta",
+    "where": "section#how \"من البلاغ إلى الاستلام في 3 خطوات\"",
+    "msg": "a section over 1.5 screens long with no link or button in it",
+    "fix": "add the action: a button in the hero, one on every priced item, one in the closing section",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "cta",
+    "where": "section#trust \"ما يفعله التطبيق لأجلك. ورقمك يبقى لك.\"",
+    "msg": "a section over 1.5 screens long with no link or button in it",
+    "fix": "add the action: a button in the hero, one on every priced item, one in the closing section",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "copy-headline",
+    "where": "h1#hero-h \"تطبيق المفقودات والموجودات في ليبيا\"",
+    "msg": "the h1 has 0 words (2 to 8 read at a glance)",
+    "fix": "put the category noun in the h1 (and who it is for, or where), in 2 to 8 words",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "copy-actions",
+    "where": "(the page)",
+    "msg": "the main action \"Download the Android app\" does not read word for word the same in the nav or hero and the closing section",
+    "fix": "few actions, one wording: at most 2 in the hero, the main action word for word in nav, hero and close",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "stagger",
+    "where": "section#how > div.wrap.mo-pc__grid > div.mo-pc__text > ol.mo-pc__steps \"انشر بلاغًا بصورة اختر الفئة والمدينة وح\"",
+    "msg": "3 rows start at 3 different left offsets (+0, +243, +210px) (inside a held section or scroll scene, whose motion --quick does not check)",
+    "fix": "start every row of the list on one left edge",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "off-grid",
+    "where": "h2#trust-h \"ما يفعله التطبيق لأجلك. ورقمك يبقى لك.\"",
+    "msg": "the section's heading starts at 601px, 521px off the page margin (80px), and no other section starts there",
+    "fix": "move it onto the page margin, or the column edge its section uses",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "off-grid",
+    "where": "h2#faq-h \"أسئلة\"",
+    "msg": "the section's heading starts at 1258px, 1178px off the page margin (80px), and no other section starts there",
+    "fix": "move it onto the page margin, or the column edge its section uses",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "col-edge",
+    "where": "section#how > div.wrap.mo-pc__grid > div.mo-pc__text \"من البلاغ إلى الاستلام في 3 خطوات انشر ب\"",
+    "msg": "the second column starts at 3 places: 732px (section#how, section#trust), 827px (section#review), 841px (section.hero.hero--split, section#faq)",
+    "fix": "start the second column of every split on the same one or two grid columns",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "text-contrast",
+    "where": "div.at-rise.fit > div.ui.ui-panel > div.ui-chat__input > span.ui-chat__ph \"اكتب رسالة\"",
+    "msg": "4 lines of text in drawn mocks read under 4.5:1 (3 colour pairs), the worst \"اكتب رسالة\" in #7f848f on #323741 at 3.18:1",
+    "fix": "lift the mocks' muted text (labels, meta, initials) to 4.5:1 on their own panel, or set it larger",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "section-gaps",
+    "where": "main#top > section.hero.hero--split / section#review",
+    "msg": "174px between these sections, -40% against the median 289px",
+    "fix": "use one gap between sections (all within 25% of each other)",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "section-gaps",
+    "where": "section#trust / section#faq",
+    "msg": "182px between these sections, -37% against the median 289px of gaps at a change of ground",
+    "fix": "use one gap between sections (all within 25% of each other)",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "section-gaps",
+    "where": "section#how / section#trust",
+    "msg": "uneven space at the edge of a band: 179px outside its edge, 110px inside it (the space on either side of a change of ground reads as one gap only when the two match)",
+    "fix": "use one gap between sections (all within 25% of each other)",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "fade-cut",
+    "where": "div.scr > div.phone > div.phone__screen > div.ph-note \"لسلامتك، أرقام الهواتف مخفية. رتّبوا الت\"",
+    "msg": "a line of div.mo-pc__visuals.frame fades out under its edge (\"لسلامتك، أرقام الهواتف\"): drawn at a fraction of #0c4a6e on #e0f2fe, half-erased (inside a held section or scroll scene, whose motion --quick does not check)",
+    "fix": "fit the mock's rows inside its panel (fewer rows, a taller panel), or end the fade below the last whole row: no row half-erased",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "fade-cut",
+    "where": "ul.ui-notify__list > li.ui-note:nth-of-type(3) > span.ui-note__text > span.ui-note__title \"رسالة من سالم أمس\"",
+    "msg": "a line of div.ui.ui-notify fades out under its edge (\"رسالة من سالم أمس\"): drawn at a fraction of #f8fafc on #2c313b, half-erased",
+    "fix": "fit the mock's rows inside its panel (fewer rows, a taller panel), or end the fade below the last whole row: no row half-erased",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "copy-length",
+    "where": "section#faq \"أسئلة\"",
+    "msg": "1 section over 90 words a screen outside the UI mocks (\"أسئلة\" 111); 50 words a screen across the page (351 words in 7 screens): a tech page says it in about 80 or fewer",
+    "fix": "cut every section to its heading, one line and the product UI: the UI says the rest; no second paragraph, no list of feature sentences",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "nav-current",
+    "where": "header.nav.nav--centre",
+    "msg": "the nav stays on screen with 4 links to the page's sections, but never marks the one you are in (no link changes as the page scrolls)",
+    "fix": "mark the link of the section on screen (a colour, a weight or a line under it) as the visitor scrolls",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "button-contrast",
+    "where": "div.hero-text.grid > div.hero__text.span-5 > div.btn-row > a.btn.btn--secondary \"شاهد الخطوات الثلاث\"",
+    "msg": "the button \"شاهد الخطوات الثلاث\" (#e3e5e9) stands only 1.21:1 off the ground around it: it reads as part of the ground, or as switched off",
+    "fix": "give the button a fill that stands at least 1.5:1 off what is around it, or an outline in the ink",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "loop-cycle",
+    "where": "article.card.card--row:nth-of-type(1) > div.panel > div.stage.stage--fade-b > div.at-rise.fit",
+    "msg": "a fragment loop of 0.9 s: under the 2.5-4 s cycle, it reads as blinking",
+    "fix": "set the loop's cycle to 2.5-4 s (--m-cycle) with every keyframe on it, repeating",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "skip-link",
+    "where": "header.nav.nav--centre > div.wrap.nav__bar > a.skip-link:nth-of-type(1) \"تخطَّ إلى المحتوى\"",
+    "msg": "the first Tab stop is \"تخطَّ إلى المحتوى\", not a skip link: a keyboard user tabs through the whole nav on every visit",
+    "fix": "add the starter's skip link as the header's first child: <a class=\"skip-link\" href=\"#top\">Skip to content</a>",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "action-repeat",
+    "where": "header.nav.nav--centre > div.wrap.nav__bar > div.nav__actions > a.btn.btn--primary \"حمّل تطبيق أندرويد\"",
+    "msg": "\"حمّل تطبيق أندرويد\" shows 2 times on the first screen at 1440px (nav, hero): the nav's button and the hero's; nothing else on the screen may repeat it",
+    "fix": "show the action once a screen besides the nav's button: the hero's, the close's or the phone bar's, never all at once",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "section-air",
+    "where": "section#trust / section#faq",
+    "msg": "494px of air between the content of these two sections: 128-480px (64-600px WARN) (SR-3)",
+    "fix": "keep 128-480px of air between the content of neighbouring sections (112-420px on a phone): the sections' padding (--padt, --padb)",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "split-pair",
+    "where": "section#how > div.wrap.mo-pc__grid \"من البلاغ إلى الاستلام في 3 خطوات انشر ب\"",
+    "msg": "the split's columns are off the page's one pair of lines: its right column starts at x 732, the first split's at 841 (it is in a scroll scene: told as a WARN) (SR-8)",
+    "fix": "start every split's right column on one shared line (wrap.left + k x (width + 24) / 12, k 5, 6 or 7; 6 on a place page) and end the left one 24px before it",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "nav",
+    "where": "header.nav.nav--centre > div.wrap.nav__bar > button.nav__toggle",
+    "msg": "the nav is lopsided: its first item starts 13px inside the content's edge (24px), while its last ends on the other edge",
+    "fix": "start the nav's first item and end its last on the content's two edges",
+    "widths": [
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "overlap-text",
+    "where": "div.app__pane.app__pane--open > div.ui.ui-doc > aside.ui-doc__note.ui-panel > div.ui-doc__msg \"اللون في الوصف يطابق الصورة.\"",
+    "msg": "inside div.ui.ui-doc, a box sits on the mock's own text and hides it mid-line (\"في الصورة الثانية تظهر بطاقة ش\") (and 1 more like it: \"تحليل الصورة 1 من 2\")",
+    "fix": "move the box off the text (or the text off the box)",
+    "widths": [
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "tap-size",
+    "where": "header.nav.nav--centre > div.wrap.nav__bar > a.nav__logo \"المفقودات ليبيا\"",
+    "msg": "a 20x44px tap target: under the 44px a phone needs",
+    "fix": "make every link and control outside running text 44px tall on a phone: display: inline-flex; align-items: center; min-height: 44px (a footer list then needs no gap), a 44px small button, or a transparent ::before laid past the box",
+    "widths": [
+     390,
+     320
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "tap-size",
+    "where": "div.closing__links > div.grid > div.span-4.stack-4 > a.nav__logo \"المفقودات ليبيا\"",
+    "msg": "a 23x44px tap target: under the 44px a phone needs",
+    "fix": "make every link and control outside running text 44px tall on a phone: display: inline-flex; align-items: center; min-height: 44px (a footer list then needs no gap), a 44px small button, or a transparent ::before laid past the box",
+    "widths": [
+     390,
+     320
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "cut-text",
+    "where": "div.app__pane.app__pane--open > div.ui.ui-doc > article.ui-doc__page > div.ui-doc__text:nth-of-type(9) \"بلاغات مفقودة قريبة بعد النشر: هاتف سامس\"",
+    "msg": "cut 6px at the bottom by the overflow of section#review > div.wrap.fill-host > div.ui.app > div.app__pane.app__pane--open: a fragment run out through its panel's edge",
+    "fix": "give the text room: no overflow clipping a line, no line past its box",
+    "widths": [
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "cut-text",
+    "where": "div.phone > div.phone__screen > div.ph-field:nth-of-type(5) > b \"محفظة\"",
+    "msg": "cut 6px at the bottom by the overflow of div.mo-pc__text > ol.mo-pc__steps > li.mo-pc__step:nth-of-type(1) > figure.mo-pc__visual: a fragment run out through its panel's edge (inside a held section or scroll scene, whose motion --quick does not check) (and 1 more like it: \"محفظة بنية\")",
+    "fix": "give the text room: no overflow clipping a line, no line past its box",
+    "widths": [
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "cut-text",
+    "where": "div.phone__screen > div.ph-list > div.ph-card:nth-of-type(2) > span.ph-score \"61%\"",
+    "msg": "cut 12px at the bottom by the overflow of ol.mo-pc__steps > li.mo-pc__step:nth-of-type(2) > figure.mo-pc__visual > div.scr (inside a held section or scroll scene, whose motion --quick does not check)",
+    "fix": "give the text room: no overflow clipping a line, no line past its box",
+    "widths": [
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "off-grid",
+    "where": "h2#review-h \"كل بلاغ يراجعه مشرف قبل نشره\"",
+    "msg": "the section's heading starts at 179px, 155px off the page margin (24px), and no other section starts there",
+    "fix": "move it onto the page margin, or the column edge its section uses",
+    "widths": [
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "off-grid",
+    "where": "h2#how-h \"من البلاغ إلى الاستلام في 3 خطوات\"",
+    "msg": "the section's heading starts at 127px, 103px off the page margin (24px), and no other section starts there (inside a held section or scroll scene, whose motion --quick does not check)",
+    "fix": "move it onto the page margin, or the column edge its section uses",
+    "widths": [
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "text-contrast",
+    "where": "li.ui-note:nth-of-type(2) > span.ui-note__text > span.ui-note__title > time \"3س\"",
+    "msg": "3 lines of text in drawn mocks read under 4.5:1 (2 colour pairs), the worst \"3س\" in #7f848f on #2c313b at 3.48:1",
+    "fix": "lift the mocks' muted text (labels, meta, initials) to 4.5:1 on their own panel, or set it larger",
+    "widths": [
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "section-gaps",
+    "where": "section#faq / footer#contact",
+    "msg": "277px between these sections, +38% against the median 201px of gaps at a change of ground",
+    "fix": "use one gap between sections (all within 25% of each other)",
+    "widths": [
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "fade-cut",
+    "where": "div.ph-list > div.ph-card:nth-of-type(1) > span.ph-meta > span.ph-sub \"طرابلس · 24 نوفمبر\"",
+    "msg": "a line of div.ph-card:nth-of-type(1) fades out under its edge (\"طرابلس · 24 نوفمبر\"): drawn at a fraction of #475569 on #ffffff, half-erased",
+    "fix": "fit the mock's rows inside its panel (fewer rows, a taller panel), or end the fade below the last whole row: no row half-erased",
+    "widths": [
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "fade-cut",
+    "where": "div.ph-list > div.ph-card:nth-of-type(2) > span.ph-meta > span.ph-chip.ph-chip--found \"معثور عليه\"",
+    "msg": "2 lines of div.ph-card:nth-of-type(2) fade out under its edge (\"معثور عليه\", \"بنغازي · 25 نوفمبر\"): drawn at a fraction of #0f766e on #ffffff, half-erased",
+    "fix": "fit the mock's rows inside its panel (fewer rows, a taller panel), or end the fade below the last whole row: no row half-erased",
+    "widths": [
+     390
+    ],
+    "from": "consistency"
+   }
+  ],
+  "crashed": [],
+  "seconds": {
+   "consistency": 112,
+   "layout": 5
+  }
+ },
+ "open": [
+  {
+   "check": "container-edges",
+   "where": "h2#faq-h \"أسئلة\"",
+   "msg": "1 text block starts on a left line at x 1258, 1178px from the container's left: text starts on the container's left, or on one split line (x 623, 732, 841) (and 19 more like it: \"أسئلة\", x 1224, x 1102) (SR-6)",
+   "fix": "start the text on the container's left, or on the one split line every split shares",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "container-edges"
+   ],
+   "wheres": [
+    "h2#faq-h \"أسئلة\""
+   ]
+  },
+  {
+   "check": "off-grid",
+   "where": "div.wrap > div.hero-text.grid > div.hero__text.span-5 > p.hero__lead \"انشر صورة وبضع كلمات عمّا فقدته أو وجدته\"",
+   "msg": "left edge at 44.5px, 20.5px off the page margin at 24px (10 elements, like a.btn.btn--primary)",
+   "fix": "move it onto the page margin, or the column edge its section uses",
+   "widths": [
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "off-grid"
+   ],
+   "wheres": [
+    "div.wrap > div.hero-text.grid > div.hero__text.span-5 > p.hero__lead \"انشر صورة وبضع كلمات عمّا فقدته أو وجدته\""
+   ]
+  },
+  {
+   "check": "off-grid",
+   "where": "div.group > div.grid > article.card.card--row:nth-of-type(1) > p \"تدخل برمز يصلك في رسالة نصية. يتحدث من و\"",
+   "msg": "left edge at 32.5px, 8.5px off the page margin at 24px (10 elements, like div.panel); 1 more in this section off the grid too (p at 38.5px)",
+   "fix": "move it onto the page margin, or the column edge its section uses",
+   "widths": [
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "off-grid"
+   ],
+   "wheres": [
+    "div.group > div.grid > article.card.card--row:nth-of-type(1) > p \"تدخل برمز يصلك في رسالة نصية. يتحدث من و\""
+   ]
+  },
+  {
+   "check": "off-grid",
+   "where": "div.wrap.grid > div.faq.span-6 > div.faq__item:nth-of-type(1) > p \"لا. يُستخدم الرقم مرة واحدة لإرسال رمز ا\"",
+   "msg": "left edge at 40.5px, 16.5px off the page margin at 24px (10 elements, like div.faq-scr); 2 more in this section off the grid too (p at 42.5px, p at 39px)",
+   "fix": "move it onto the page margin, or the column edge its section uses",
+   "widths": [
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "off-grid"
+   ],
+   "wheres": [
+    "div.wrap.grid > div.faq.span-6 > div.faq__item:nth-of-type(1) > p \"لا. يُستخدم الرقم مرة واحدة لإرسال رمز ا\""
+   ]
+  },
+  {
+   "check": "edge-left",
+   "where": "section.hero.hero--split p.hero__lead \"انشر صورة وبضع كلمات عمّا فقدته \"",
+   "msg": "starts at x 856; the lines are 80 and the column starts",
+   "fix": "start it on the .wrap left line",
+   "widths": [
+    1440
+   ],
+   "from": "layout",
+   "ids": [
+    "edge-left"
+   ],
+   "wheres": [
+    "section.hero.hero--split p.hero__lead \"انشر صورة وبضع كلمات عمّا فقدته \""
+   ]
+  },
+  {
+   "check": "edge-left",
+   "where": "#trust h2 \"ما يفعله التطبيق لأجلك. ورقمك يب\"",
+   "msg": "starts at x 600; the lines are 80 and the column starts",
+   "fix": "start it on the .wrap left line",
+   "widths": [
+    1440
+   ],
+   "from": "layout",
+   "ids": [
+    "edge-left"
+   ],
+   "wheres": [
+    "#trust h2 \"ما يفعله التطبيق لأجلك. ورقمك يب\""
+   ]
+  },
+  {
+   "check": "edge-left",
+   "where": "#faq p \"لا. يُستخدم الرقم مرة واحدة لإرس\"",
+   "msg": "starts at x 93.6; the lines are 80 and the column starts",
+   "fix": "start it on the .wrap left line",
+   "widths": [
+    1440
+   ],
+   "from": "layout",
+   "ids": [
+    "edge-left"
+   ],
+   "wheres": [
+    "#faq p \"لا. يُستخدم الرقم مرة واحدة لإرس\""
+   ]
+  },
+  {
+   "check": "edge-left",
+   "where": "#faq p \"ليس بعد. التطبيق يعمل على هواتف \"",
+   "msg": "starts at x 93.6; the lines are 80 and the column starts",
+   "fix": "start it on the .wrap left line",
+   "widths": [
+    1440
+   ],
+   "from": "layout",
+   "ids": [
+    "edge-left"
+   ],
+   "wheres": [
+    "#faq p \"ليس بعد. التطبيق يعمل على هواتف \""
+   ]
+  },
+  {
+   "check": "edge-left",
+   "where": "#faq p \"يراجع مشرف كل بلاغ أولًا. تبدأ ا\"",
+   "msg": "starts at x 93.6; the lines are 80 and the column starts",
+   "fix": "start it on the .wrap left line",
+   "widths": [
+    1440
+   ],
+   "from": "layout",
+   "ids": [
+    "edge-left"
+   ],
+   "wheres": [
+    "#faq p \"يراجع مشرف كل بلاغ أولًا. تبدأ ا\""
+   ]
+  },
+  {
+   "check": "edge-left",
+   "where": "#faq p \"لا. يطلب منك التطبيق وصف الوثيقة\"",
+   "msg": "starts at x 93.6; the lines are 80 and the column starts",
+   "fix": "start it on the .wrap left line",
+   "widths": [
+    1440
+   ],
+   "from": "layout",
+   "ids": [
+    "edge-left"
+   ],
+   "wheres": [
+    "#faq p \"لا. يطلب منك التطبيق وصف الوثيقة\""
+   ]
+  },
+  {
+   "check": "edge-left",
+   "where": "#faq p \"أنت ومن وجده. الذكاء الاصطناعي ي\"",
+   "msg": "starts at x 93.6; the lines are 80 and the column starts",
+   "fix": "start it on the .wrap left line",
+   "widths": [
+    1440
+   ],
+   "from": "layout",
+   "ids": [
+    "edge-left"
+   ],
+   "wheres": [
+    "#faq p \"أنت ومن وجده. الذكاء الاصطناعي ي\""
+   ]
+  },
+  {
+   "check": "lines",
+   "where": "page",
+   "msg": "headings and leads start on 3 lines (x 840.7, 856, 600); the page has 80 and one split line",
+   "fix": "put the block on the .wrap lines or the grid columns",
+   "widths": [
+    1440
+   ],
+   "from": "layout",
+   "ids": [
+    "lines"
+   ],
+   "wheres": [
+    "page"
+   ]
+  },
+  {
+   "check": "edge-left",
+   "where": "nav logo",
+   "msg": "at x 1203.3, the page's left line is 80",
+   "fix": "start it on the .wrap left line",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "layout",
+   "ids": [
+    "edge-left"
+   ],
+   "wheres": [
+    "nav logo"
+   ]
+  },
+  {
+   "check": "edge-right",
+   "where": "nav actions",
+   "msg": "end at x 325.5, the page's right line is 1360",
+   "fix": "end it on the .wrap right line",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "layout",
+   "ids": [
+    "edge-right"
+   ],
+   "wheres": [
+    "nav actions"
+   ]
+  }
+ ],
+ "waived": [
+  {
+   "check": "copy-headline",
+   "where": "h1#hero-h \"تطبيق المفقودات والموجودات في ليبيا\"",
+   "msg": "\"تطبيق المفقودات والموجودات في ليبيا\" does not name what is sold (lost and found app for libya, lost, found, app, from flags)",
+   "fix": "put the category noun in the h1 (and who it is for, or where), in 2 to 8 words",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "copy-headline"
+   ],
+   "wheres": [
+    "h1#hero-h \"تطبيق المفقودات والموجودات في ليبيا\""
+   ],
+   "reason": "The h1 is Arabic: it reads 'lost and found app in Libya', the category and the place; the check matches only the English flag words lost, found and app."
+  },
+  {
+   "check": "stagger",
+   "where": "section#faq > div.wrap.grid > div.faq.span-6 \"هل يرى الآخرون رقم هاتفي؟ لا. يُستخدم ال\"",
+   "msg": "5 rows start at 4 different left offsets (+5, +261, +160, +5, +0px)",
+   "fix": "start every row of the list on one left edge",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "stagger"
+   ],
+   "wheres": [
+    "section#faq > div.wrap.grid > div.faq.span-6 \"هل يرى الآخرون رقم هاتفي؟ لا. يُستخدم ال\""
+   ],
+   "reason": "The page is right to left: every question and answer starts on the same right edge; the left ends are the ragged line ends of Arabic text."
+  },
+  {
+   "check": "off-grid",
+   "where": "div.wrap.fill-host > div.grid.grid--top > div.span-6.start-7 > p.t-lead.muted \"يرى فريق المراجعة كل بلاغ جديد مع قراءة \"",
+   "msg": "left edge at 86px, 6px off the page margin at 80px (5 elements, like div.ui.app)",
+   "fix": "move it onto the page margin, or the column edge its section uses",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "off-grid"
+   ],
+   "wheres": [
+    "div.wrap.fill-host > div.grid.grid--top > div.span-6.start-7 > p.t-lead.muted \"يرى فريق المراجعة كل بلاغ جديد مع قراءة \""
+   ],
+   "reason": "Right-to-left paragraph: it starts on the split line at the right; x 86 is where its last line ends, not where it starts."
+  },
+  {
+   "check": "container-edges",
+   "where": "div.wrap > div.hero-text.grid > div.hero__text.span-5 > p.hero__kicker \"يعمل في 20 مدينة ليبية\"",
+   "msg": "1 text block starts on a left line at x 1352, 1272px from the container's left: text starts on the container's left, or on one split line (x 623, 732, 841) (SR-6)",
+   "fix": "start the text on the container's left, or on the one split line every split shares",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "container-edges"
+   ],
+   "wheres": [
+    "div.wrap > div.hero-text.grid > div.hero__text.span-5 > p.hero__kicker \"يعمل في 20 مدينة ليبية\""
+   ],
+   "reason": "Right-to-left page: the notice line starts on the container's right line at x 1360, the mirror of the left line the check expects."
+  },
+  {
+   "check": "container-edges",
+   "where": "div.wrap > div.closing__links > div.footer__legal > span \"© 2026 المفقودات ليبيا\"",
+   "msg": "1 text block starts on a left line at x 1313, 1233px from the container's left: text starts on the container's left, or on one split line (x 623, 732, 841) (SR-6)",
+   "fix": "start the text on the container's left, or on the one split line every split shares",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "container-edges"
+   ],
+   "wheres": [
+    "div.wrap > div.closing__links > div.footer__legal > span \"© 2026 المفقودات ليبيا\""
+   ],
+   "reason": "Right-to-left page: the legal line starts on the container's right line, the mirror of the left line the check expects."
+  }
+ ],
+ "warnCount": 38,
+ "at": "2026-11-26T19:50:42.767Z",
+ "openTold": true,
+ "session": "4b83a683-2a26-4481-aca9-2863d1023a6a"
+}
